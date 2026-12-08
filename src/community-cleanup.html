@@ -15,6 +15,10 @@
       href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
     <script>
       tailwind.config = {
         theme: {
@@ -33,51 +37,18 @@
         },
       };
     </script>
-    <style>
-      #lang-switch::before {
-        position: absolute;
-        top: 0.25rem;
-        bottom: 0.25rem;
-        left: 0.25rem;
-        width: calc((100% - 0.5rem) / 2);
-        border-radius: 9999px;
-        background-color: #064e3b;
-        content: "";
-        pointer-events: none;
-        transition: transform 300ms cubic-bezier(0.2, 0.8, 0.2, 1);
-      }
-
-      #lang-switch:has([data-lang="en"].act)::before {
-        transform: translateX(100%);
-      }
-
-      #lang-switch [data-lang] {
-        position: relative;
-        z-index: 1;
-        transition: color 300ms ease;
-      }
-
-      #lang-switch [data-lang].act {
-        background-color: transparent;
-        color: #fff;
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        #lang-switch::before,
-        #lang-switch [data-lang] {
-          transition: none;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="./community-cleanup.css" />
   </head>
   <body class="bg-paper font-sans text-deep antialiased">
     <header
+      id="cleanup-header"
       class="fixed inset-x-0 top-0 z-40 border-b border-deep/5 bg-paper/90 text-forest shadow-sm backdrop-blur-md"
     >
       <div
         class="mx-auto flex min-h-20 max-w-7xl items-center justify-between gap-4 px-4 sm:px-8"
       >
         <a
+          id="cleanup-brand"
           href="index.html#home"
           class="flex items-center gap-3"
           aria-label="Green Luang Prabang home"
@@ -125,6 +96,7 @@
             </button>
           </div>
           <a
+            id="cleanup-back"
             href="index.html#projects"
             class="rounded-full bg-forest px-4 py-2 text-xs font-semibold text-white transition hover:bg-leaf sm:px-5 sm:text-sm"
           >
@@ -137,30 +109,30 @@
     </header>
 
     <main class="pb-20 pt-28 sm:pt-32">
-      <section class="mx-auto max-w-7xl px-4 py-8 sm:px-8 sm:py-12">
+      <section id="cleanup-hero" class="mx-auto max-w-7xl px-4 py-8 sm:px-8 sm:py-12">
         <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <div class="space-y-6">
             <span
-              class="inline-flex items-center gap-2 rounded-full bg-sand px-4 py-2 text-xs font-semibold text-earth"
+              class="inline-flex items-center gap-2 rounded-full bg-white/10 shadow-inner shadow-gray-300 px-4 py-2 text-xs font-semibold text-emerald-900 sm:text-sm"
             >
-              <i class="ri-delete-bin-7-line" aria-hidden="true"></i>
+              <i class="fa-solid fa-earth-asia text-xl" aria-hidden="true"></i>
               <span
-                data-lo="ກິດຈະກຳສິ່ງແວດລ້ອມຊຸມຊົນ"
-                data-en="COMMUNITY ENVIRONMENTAL ACTION"
-                >ກິດຈະກຳສິ່ງແວດລ້ອມຊຸມຊົນ</span
+                class="cleanup-eyebrow-text"
+                data-lo="ການກະທຳເລັກນ້ອຍ ສ້າງການປ່ຽນແປງທີ່ຍິ່ງໃຫຍ່"
+                data-en="Small Action Big Change"
+                ></span
               >
             </span>
             <h1
               class="text-3xl font-bold leading-snug text-deep sm:text-5xl"
-              data-lo="ກິດຈະກຳເກັບຂີ້ເຫຍື້ອຊຸມຊົນ"
-              data-en="Community Clean-Up Activity"
+              data-lo="ມື້ລະຖົງ ຫຼວງພະບາງ"
+              data-en="Onebag A Day Luang Prabang"
             >
-              ກິດຈະກຳເກັບຂີ້ເຫຍື້ອຊຸມຊົນ
             </h1>
             <p
               class="text-base leading-relaxed text-deep/75 sm:text-lg"
-              data-lo="ຊາວເມືອງ, ນັກຮຽນ ແລະ ອາສາສະໝັກ ຮ່ວມກັນເກັບຂີ້ເຫຍື້ອໃນພື້ນທີ່ສາທາລະນະ, ແຄມແມ່ນ້ຳ ແລະ ເສັ້ນທາງອ້ອມວັດ ເພື່ອສ້າງຈິດສຳນຶກໃນການຖິ້ມຂີ້ເຫຍື້ອ."
-              data-en="Residents, students, and volunteers work together to collect litter in public areas, along riverbanks, and around temples while raising awareness about responsible waste disposal."
+              data-lo="ການຮ່ວມມືຂອງປະຊາຊົນ, ນັກຮຽນ ແລະ ອາສາສະໝັກ ໃນການເກັບຂີ້ເຫຍື້ອຕາມສະຖານທີ່ສາທາລະນະ ແລະ ແຄມແມ່ນ້ຳ ເພື່ອສ້າງຈິດສຳນຶກ ແລະ ເປັນແບບຢ່າງທີ່ດີໃນການຮັກສາສິ່ງແວດລ້ອມ."
+              data-en="A collaboration of local people, students, and volunteers collecting waste across public spaces and riverbanks to raise awareness and set a positive example for environmental care."
             >
               ຊາວເມືອງ, ນັກຮຽນ ແລະ ອາສາສະໝັກ ຮ່ວມກັນເກັບຂີ້ເຫຍື້ອໃນພື້ນທີ່ສາທາລະນະ, ແຄມແມ່ນ້ຳ ແລະ ເສັ້ນທາງອ້ອມວັດ ເພື່ອສ້າງຈິດສຳນຶກໃນການຖິ້ມຂີ້ເຫຍື້ອ.
             </p>
@@ -289,30 +261,28 @@
         </div>
       </section>
 
-      <section class="mt-12 border-y border-deep/5 bg-white/70 py-16 sm:mt-16">
+      <section id="cleanup-actions" class="mt-12 border-y border-deep/5 py-16 sm:mt-16">
         <div class="mx-auto max-w-7xl px-4 sm:px-8">
           <div class="mx-auto mb-10 max-w-2xl text-center">
             <p
               class="text-xs font-bold uppercase tracking-[0.2em] text-leaf"
-              data-lo="ຮ່ວມກັນລົງມືເຮັດ"
+              data-lo="ຮ່ວມມືກັນ"
               data-en="HOW WE TAKE ACTION"
             >
-              ຮ່ວມກັນລົງມືເຮັດ
             </p>
             <h2
               class="mt-3 text-2xl font-bold text-deep sm:text-3xl"
               data-lo="ທຸກຄົນສາມາດຊ່ວຍໄດ້"
               data-en="Everyone can make a difference"
             >
-              ທຸກຄົນສາມາດຊ່ວຍໄດ້
             </h2>
           </div>
           <div class="grid gap-5 md:grid-cols-3">
             <article
-              class="rounded-3xl border border-deep/10 bg-paper p-6 shadow-sm"
+              class="rounded-3xl border border-deep/10 bg-white p-6 shadow-sm"
             >
               <i
-                class="ri-group-line text-3xl text-forest"
+                class="ri-group-line text-3xl text-forest "
                 aria-hidden="true"
               ></i>
               <h3
@@ -320,18 +290,16 @@
                 data-lo="ລວມພະລັງຊຸມຊົນ"
                 data-en="Bring the community together"
               >
-                ລວມພະລັງຊຸມຊົນ
               </h3>
               <p
                 class="mt-2 leading-relaxed text-deep/70"
-                data-lo="ຊາວເມືອງ, ນັກຮຽນ ແລະ ອາສາສະໝັກ ຮ່ວມມືກັນໃນກິດຈະກຳ."
-                data-en="Residents, students, and volunteers take part together."
+                data-lo="ປະຊາຊົນ, ນັກຮຽນ ແລະ ອາສາສະໝັກ ສາມາດຮ່ວມມືກັນໃນກິດຈະກຳເກັບຂີ້ເຫຍື້ອ."
+                data-en="Residents, students, and volunteers can work together in waste collection activities."
               >
-                ຊາວເມືອງ, ນັກຮຽນ ແລະ ອາສາສະໝັກ ຮ່ວມມືກັນໃນກິດຈະກຳ.
               </p>
             </article>
             <article
-              class="rounded-3xl border border-deep/10 bg-paper p-6 shadow-sm"
+              class="rounded-3xl border border-deep/10 bg-white p-6 shadow-sm"
             >
               <i
                 class="ri-map-pin-line text-3xl text-forest"
@@ -339,22 +307,19 @@
               ></i>
               <h3
                 class="mt-4 text-lg font-bold"
-                data-lo="ດູແລພື້ນທີ່ຮ່ວມກັນ"
-                data-en="Care for shared places"
+                data-lo="ພື້ນທີ່ໃນກິດຈະກຳ"
+                data-en="Activity Area"
               >
-                ດູແລພື້ນທີ່ຮ່ວມກັນ
               </h3>
               <p
                 class="mt-2 leading-relaxed text-deep/70"
-                data-lo="ເກັບຂີ້ເຫຍື້ອຕາມພື້ນທີ່ສາທາລະນະ, ແຄມແມ່ນ້ຳ ແລະ ບໍລິເວນອ້ອມວັດ."
-                data-en="Collect litter in public areas, along riverbanks, and around temples."
+                data-lo="ພວກເຮົາຈະເກັບຂີ້ເຫຍື້ອຕາມພື້ນທີ່ສາທາລະນະ, ແຄມແມ່ນ້ຳຂອງ-ນ້ຳຄານ ແລະ ຈຸດຕ່າງໆໃນຕົວເມືອງ."
+                data-en="We will collect trash across public areas, along the banks of the Mekong and Nam Khan rivers, and at various spots throughout the city."
               >
-                ເກັບຂີ້ເຫຍື້ອຕາມພື້ນທີ່ສາທາລະນະ, ແຄມແມ່ນ້ຳ ແລະ
-                ບໍລິເວນອ້ອມວັດ.
               </p>
             </article>
             <article
-              class="rounded-3xl border border-deep/10 bg-paper p-6 shadow-sm"
+              class="rounded-3xl border border-deep/10 bg-white p-6 shadow-sm"
             >
               <i
                 class="ri-lightbulb-line text-3xl text-forest"
@@ -369,11 +334,9 @@
               </h3>
               <p
                 class="mt-2 leading-relaxed text-deep/70"
-                data-lo="ສົ່ງເສີມການຖິ້ມຂີ້ເຫຍື້ອຢ່າງຮັບຜິດຊອບ ແລະ ການຮັກສາຄວາມສະອາດ."
-                data-en="Encourage responsible waste disposal and care for the local environment."
+                data-lo="ສົ່ງເສີມກໃຫ້ທຸກຄົນມີຄວາມຮັບຜິດຊອບໃນການຖີ້ມຂີ້ເຫຍື້ອ ແລະ ເປັນແບບຢ່າງທີ່ດີໃຫ້ຄົນລຸ້ນຕໍ່ໄປ."
+                data-en="Encourage everyone to take responsibility for proper waste disposal and set a good example for future generations."
               >
-                ສົ່ງເສີມການຖິ້ມຂີ້ເຫຍື້ອຢ່າງຮັບຜິດຊອບ ແລະ
-                ການຮັກສາຄວາມສະອາດ.
               </p>
             </article>
           </div>
@@ -381,7 +344,7 @@
       </section>
     </main>
 
-    <footer class="bg-deep py-12 text-white sm:py-14">
+    <footer id="cleanup-footer" class="bg-deep py-12 text-white sm:py-14">
       <div class="mx-auto max-w-7xl px-4 sm:px-8">
         <div class="mb-10 grid gap-8 md:grid-cols-12">
           <div class="flex flex-col items-start gap-5 sm:flex-row sm:gap-7 md:col-span-7">
@@ -487,37 +450,8 @@
       </div>
     </footer>
 
+    <script src="slideCleanup.js"></script>
     <script>
-      const cleanupImages = [
-        "Images_cleanup/854944080_1488870426418765_8871877238937711309_n.png",
-        "Images_cleanup/WhatsApp Image 2026-10-21 at 19.15.38.jpeg",
-        "Images_cleanup/waste activity1.jpeg",
-        "Images_cleanup/waste activity2.jpeg",
-        "Images_cleanup/waste activity 3.jpeg",
-        "Images_cleanup/waste activity 4.jpeg",
-        "Images_cleanup/waste activity 5.jpeg",
-        "Images_cleanup/832819428_1654885873006871_7689622961727614658_n.jpg",
-      ];
-      const cleanupImage = document.getElementById("cleanup-image");
-      const cleanupImageStatus = document.getElementById("cleanup-image-status");
-      let cleanupImageIndex = 0;
-
-      function showCleanupImage(offset) {
-        cleanupImageIndex =
-          (cleanupImageIndex + offset + cleanupImages.length) %
-          cleanupImages.length;
-        cleanupImage.src = cleanupImages[cleanupImageIndex];
-        cleanupImageStatus.textContent = `${cleanupImageIndex + 1} / ${cleanupImages.length}`;
-      }
-
-      document
-        .getElementById("cleanup-image-prev")
-        .addEventListener("click", () => showCleanupImage(-1));
-      document
-        .getElementById("cleanup-image-next")
-        .addEventListener("click", () => showCleanupImage(1));
-      showCleanupImage(0);
-
       const languageButtons = document.querySelectorAll("[data-lang]");
       const translatableElements = document.querySelectorAll("[data-lo][data-en]");
       let currentLanguage = "lo";

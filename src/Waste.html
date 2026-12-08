@@ -11,6 +11,7 @@
       href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
       rel="stylesheet"
     />
+
     <script>
       tailwind.config = {
         theme: {
@@ -31,89 +32,7 @@
         },
       };
     </script>
-    <style>
-      #hd {
-        background-color: rgba(251, 250, 246, 0.9);
-        -webkit-backdrop-filter: blur(12px);
-        backdrop-filter: blur(12px);
-      }
-
-      #lang-switch::before {
-        position: absolute;
-        top: 0.25rem;
-        bottom: 0.25rem;
-        left: 0.25rem;
-        width: calc((100% - 0.5rem) / 2);
-        border-radius: 9999px;
-        background-color: #064e3b;
-        content: "";
-        pointer-events: none;
-        transition: transform 300ms cubic-bezier(0.2, 0.8, 0.2, 1);
-      }
-
-      #lang-switch:has([data-lang="en"].act)::before {
-        transform: translateX(100%);
-      }
-
-      #lang-switch [data-lang] {
-        position: relative;
-        z-index: 1;
-        transition: color 300ms ease;
-      }
-
-      #lang-switch [data-lang].act {
-        background-color: transparent;
-        color: #fff;
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        #lang-switch::before,
-        #lang-switch [data-lang] {
-          transition: none;
-        }
-      }
-
-      .waste-guide-card {
-        --bin-accent: #2563eb;
-        --bin-tint: #eff6ff;
-        border-color: color-mix(in srgb, var(--bin-accent) 18%, white);
-      }
-
-      .waste-guide-art {
-        background:
-          radial-gradient(
-            circle at 50% 42%,
-            color-mix(in srgb, var(--bin-accent) 18%, white),
-            transparent 68%
-          ),
-          linear-gradient(145deg, var(--bin-tint), #fff 78%);
-      }
-
-      .waste-guide-bin {
-        filter: drop-shadow(0 22px 18px rgb(10 59 42 / 16%));
-      }
-
-      .waste-guide-content.is-changing {
-        animation: waste-guide-enter 360ms ease both;
-      }
-
-      @keyframes waste-guide-enter {
-        from {
-          opacity: 0;
-          transform: translateY(10px);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        .waste-guide-content.is-changing {
-          animation: none;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="./waste.css" />
   </head>
   <body class="bg-paper font-sans text-deep antialiased">
     <!-- HEADER -->
@@ -172,10 +91,10 @@
             </button>
           </div>
           <a
-            href="index.html#projects"
+            href="index.html#Issues"
             class="group inline-flex items-center gap-2 rounded-full bg-forest px-4 py-2 text-xs font-semibold text-white transition hover:bg-leaf sm:px-5 sm:text-sm"
           >
-            <span data-i18n="back_projects">ກັບສູ່ໂຄງການ</span>
+            <span data-i18n="back_issues">ກັບໄປຫາບັນຫາ</span>
             <i
               class="ri-arrow-right-line inline-block transition-transform duration-300 group-hover:translate-x-1 group-focus-visible:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0 motion-reduce:group-focus-visible:translate-x-0"
               aria-hidden="true"
@@ -187,13 +106,14 @@
 
     <main class="pt-28 pb-20">
       <!-- HERO / OVERVIEW SECTION -->
-      <section class="mx-auto max-w-7xl px-4 sm:px-12 py-12">
-        <div class="grid lg:grid-cols-2 gap-12 items-center">
-          <div class="space-y-6">
+      <section class="mx-auto max-w-7xl px-4 border-b  sm:px-12 py-12">
+        <div id="waste-overview-grid" class="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
+          <div id="waste-overview-copy" class="space-y-6">
             <span
-              class="inline-block rounded-full bg-sand px-4 py-1.5 text-xs font-semibold text-earth"
-              data-i18n="badge_unesco"
+              class="inline-flex items-center gap-2 rounded-full border-b border-current/20 shadow px-4 py-1.5 text-xs font-semibold text-emerald-900"
             >
+              <i class="ri-recycle-line text-xl text-emerald-700" aria-hidden="true"></i>
+              <span data-i18n="waste_eyebrow"></span>
             </span>
             <h1
               class="text-3xl sm:text-5xl font-bold leading-snug text-deep"
@@ -206,7 +126,7 @@
             <div class="flex flex-wrap gap-4 pt-2">
               <a
                 href="#challenges"
-                class="group inline-flex items-center gap-2 rounded-full bg-forest px-8 py-3.5 font-semibold text-white shadow-md transition hover:bg-leaf"
+                class="group inline-flex items-center gap-2 rounded-full bg-linear-to-r from-leaf to-green-900 px-8 py-3.5 font-semibold text-white shadow-inner shadow-white/50 transition"
               >
                 <span data-i18n="btn_explore"></span>
                 <i
@@ -216,9 +136,9 @@
               </a>
               <a
                 href="#solutions"
-                class="group inline-flex items-center gap-2 rounded-full border border-forest/40 px-8 py-3.5 font-semibold text-forest transition hover:bg-forest/10"
+                class="group inline-flex items-center gap-2 rounded-full border border-forest/40 px-8 py-3.5 font-semibold text-forest transition-transform duration-300 hover:-translate-y-[3px] focus-visible:-translate-y-[3px] motion-reduce:transition-none motion-reduce:hover:translate-y-0 motion-reduce:focus-visible:translate-y-0"
               >
-                <span data-i18n="btn_solutions">ແນວທາງແກ້ໄຂ</span>
+                <span data-i18n="btn_solutions"></span>
                 <i
                   class="ri-lightbulb-line inline-block transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110 group-focus-visible:rotate-12 group-focus-visible:scale-110 motion-reduce:transition-none motion-reduce:group-hover:transform-none motion-reduce:group-focus-visible:transform-none"
                   aria-hidden="true"
@@ -227,7 +147,7 @@
             </div>
           </div>
           <!-- Image Card -->
-          <div class="relative">
+          <div id="waste-overview-image" class="relative">
             <div
               class="aspect-4/3 rounded-[2.5rem] overflow-hidden shadow-2xl border border-deep/10"
             >
@@ -251,82 +171,28 @@
             </div>
           </div>
         </div>
-
-        <!-- Key Statistics Grid -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
-          <div class="rounded-3xl bg-white p-7 border border-deep/10 shadow-sm">
-            <div
-              class="text-3xl font-bold text-forest mb-2"
-              data-i18n="stat1_value"
-            >
-              ~25,000 ໂຕນ
-            </div>
-            <div class="flex items-center gap-2 text-sm font-semibold text-deep">
-              <i
-                class="ri-delete-bin-line shrink-0 text-lg text-forest"
-                aria-hidden="true"
-              ></i>
-              <span data-i18n="stat1_title"></span>
-            </div>
-            <p class="text-xs text-deep/70 mt-1" data-i18n="stat1_desc"></p>
-          </div>
-          <div class="rounded-3xl bg-white p-7 border border-deep/10 shadow-sm">
-            <div
-              class="text-3xl font-bold text-forest mb-2"
-              data-i18n="stat2_value"
-            ></div>
-            <div class="flex items-center gap-2 text-sm font-semibold text-deep">
-              <i
-                class="ri-home-4-line shrink-0 text-lg text-forest"
-                aria-hidden="true"
-              ></i>
-              <span data-i18n="stat2_title"></span>
-            </div>
-            <p class="text-xs text-deep/70 mt-1" data-i18n="stat2_desc"></p>
-          </div>
-          <div class="rounded-3xl bg-white p-7 border border-deep/10 shadow-sm">
-            <div
-              class="text-3xl font-bold text-forest mb-2"
-              data-i18n="stat3_value"
-            ></div>
-            <div class="flex items-center gap-2 text-sm font-semibold text-deep">
-              <i
-                class="ri-recycle-line shrink-0 text-lg text-forest"
-                aria-hidden="true"
-              ></i>
-              <span data-i18n="stat3_title"></span>
-            </div>
-            <p class="text-xs text-deep/70 mt-1" data-i18n="stat3_desc"></p>
-          </div>
-          <div class="rounded-3xl bg-white p-7 border border-deep/10 shadow-sm">
-            <div
-              class="text-3xl font-bold text-forest mb-2"
-              data-i18n="stat4_value"
-            ></div>
-            <div class="flex items-center gap-2 text-sm font-semibold text-deep">
-              <i
-                class="ri-map-pin-line shrink-0 text-lg text-forest"
-                aria-hidden="true"
-              ></i>
-              <span data-i18n="stat4_title"></span>
-            </div>
-            <p class="text-xs text-deep/70 mt-1" data-i18n="stat4_desc"></p>
-          </div>
+        <div class="flex justify-center items-center mt-10 text-sm font-medium text-deep/90">
+          <a
+            href="#challenges"
+            class="flex flex-col items-center gap-0.5 rounded text-sm font-medium text-deep/90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest"
+          >
+            <span data-i18n="scroll"></span>
+            <i class="ri-arrow-down-s-line animate-bounce text-xl motion-reduce:animate-none" aria-hidden="true"></i>
+          </a>
         </div>
       </section>
-
       <!-- SECTION: KEY CHALLENGES WITH IMAGES -->
       <section
         id="challenges"
-        class="mx-auto max-w-7xl px-4 sm:px-12 py-20 bg-sand/60 rounded-[3rem] my-12"
+        class="mx-auto max-w-7xl px-4 sm:px-12 py-20 my-12"
       >
         <div class="text-center max-w-3xl mx-auto space-y-4">
           <span
-            class="text-xs uppercase tracking-widest text-earth font-bold"
+            class="text-xs uppercase tracking-widest text-emerald-700 font-bold"
             data-i18n="challenges_eyebrow"
           ></span>
           <h2
-            class="text-3xl sm:text-4xl font-bold text-deep"
+            class="text-3xl sm:text-4xl font-bold text-emerald-900"
             data-i18n="challenges_title"
           ></h2>
           <p class="text-deep/70 text-base" data-i18n="challenges_sub"></p>
@@ -451,14 +317,19 @@
       </section>
 
       <!-- SECTION: INTERACTIVE WASTE SORTING GUIDE -->
-      <section id="solutions" class="mx-auto max-w-7xl px-4 py-16 sm:px-12">
+      <section
+        id="solutions"
+        aria-labelledby="waste-guide-heading"
+        class="mx-auto max-w-7xl px-4 py-16 sm:px-12"
+      >
         <div class="mx-auto mb-10 max-w-3xl space-y-4 text-center">
           <span
-            class="text-xs font-bold uppercase tracking-[0.22em] text-earth"
+            class="text-xs font-bold uppercase tracking-[0.22em] text-emerald-700"
             data-i18n="guide_eyebrow"
           ></span>
           <h2
-            class="text-3xl font-bold text-deep sm:text-4xl"
+            id="waste-guide-heading"
+            class="text-3xl font-bold text-emerald-900 sm:text-4xl"
             data-i18n="guide_title"
           ></h2>
           <p class="text-base leading-relaxed text-deep/70" data-i18n="guide_sub"></p>
@@ -578,30 +449,171 @@
         </div>
       </section>
     </main>
-
-    <!-- FOOTER -->
-    <footer class="bg-deep py-14 text-white">
-      <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:px-12 md:grid-cols-2">
-        <div>
-          <b class="text-xl">Green Luang Prabang</b>
-          <p class="mt-3 max-w-md text-white/75" data-i18n="footer_desc">
-            ຫຼວງພະບາງທີ່ສະອາດ ຂຽວ ແລະ ຍືນຍົງກວ່າ
-            ບ່ອນທີ່ຊຸມຊົນຮ່ວມກັນປົກປ້ອງທຳມະຊາດ ແລະ ສ້າງໂອກາດໃຫ້ຄົນລຸ້ນຕໍ່ໄປ.
-          </p>
-        </div>
-        <div class="flex flex-col md:items-end justify-center">
-          <p class="text-sm text-white/75" data-i18n="footer_copy">
-            © 2026 Green Luang Prabang. Community Environmental Initiative.
-          </p>
-          <a
-            href="index.html"
-            class="mt-3 text-mist underline text-sm font-semibold"
-            data-i18n="back_main_site"
-            >ກັບສູ່ເວັບໄຊຫຼັກ ↗</a
+    <footer class="bg-deep py-12 text-white sm:py-14">
+      <div class="mx-auto max-w-7xl px-4 sm:px-12">
+        <div class="mb-10 grid grid-cols-1 items-start gap-8 md:grid-cols-12">
+          <div
+            class="flex flex-col items-start gap-5 sm:flex-row sm:gap-7 md:col-span-7"
           >
+            <a
+              href="index.html#home"
+              class="shrink-0 rounded-2xl bg-white p-2"
+              aria-label="Green Luang Prabang home"
+            >
+              <img
+                src="Images/Green LPB _ without background (1).png"
+                alt="Green Luang Prabang logo"
+                class="h-24 w-24 object-contain"
+              />
+            </a>
+            <div class="space-y-2 text-sm text-gray-300">
+              <h2
+                class="inline-flex items-center gap-2 text-xl font-bold tracking-wide text-white"
+              >
+                <i class="ri-leaf-line text-emerald-300" aria-hidden="true"></i>
+                Green Luang Prabang
+              </h2>
+              <p
+                class="max-w-md leading-relaxed text-gray-400"
+                data-i18n="footer_desc"
+              ></p>
+              <p class="inline-flex items-center gap-2 text-gray-300">
+                <i
+                  class="ri-map-pin-line text-emerald-300"
+                  aria-hidden="true"
+                ></i>
+                <span data-i18n="footer_location"></span>
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col space-y-3 text-sm text-gray-300 md:col-span-5 md:pl-6"
+          >
+            <h3
+              class="text-base font-bold uppercase tracking-[0.12em] text-emerald-200"
+              data-i18n="footer_contact"
+            ></h3>
+            <div class="flex items-baseline gap-2">
+              <i
+                class="ri-phone-line w-4 text-emerald-300"
+                aria-hidden="true"
+              ></i>
+              <span
+                class="font-medium text-gray-200"
+                data-i18n="footer_phone"
+              ></span>
+              <a
+                href="tel:+8562023246519"
+                class="transition-colors duration-200 hover:text-emerald-300"
+                >020 23 246 519</a
+              >
+            </div>
+            <div class="flex items-baseline gap-2">
+              <i
+                class="ri-mail-line w-4 text-emerald-300"
+                aria-hidden="true"
+              ></i>
+              <span
+                class="font-medium text-gray-200"
+                data-i18n="footer_email"
+              ></span>
+              <a
+                href="mailto:greenluangprabang@gmail.com"
+                class="break-all transition-colors duration-200 hover:text-emerald-300"
+                >greenluangprabang@gmail.com</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="my-6 border-t border-gray-800/80"></div>
+
+        <div
+          class="flex flex-col gap-6 pt-2 md:flex-row md:items-center md:justify-between"
+        >
+          <nav
+            aria-label="Footer navigation"
+            class="flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-xs font-semibold text-gray-300 md:justify-start"
+          >
+            <a
+              href="index.html#home"
+              class="relative after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-emerald-300 after:transition-transform after:duration-200 hover:text-emerald-300 hover:after:scale-x-100 focus-visible:text-emerald-300 focus-visible:after:scale-x-100"
+              data-i18n="footer_nav_home"
+            ></a>
+            <a
+              href="index.html#about"
+              class="relative after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-emerald-300 after:transition-transform after:duration-200 hover:text-emerald-300 hover:after:scale-x-100 focus-visible:text-emerald-300 focus-visible:after:scale-x-100"
+              data-i18n="footer_nav_about"
+            ></a>
+            <a
+              href="index.html#projects"
+              class="relative after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-emerald-300 after:transition-transform after:duration-200 hover:text-emerald-300 hover:after:scale-x-100 focus-visible:text-emerald-300 focus-visible:after:scale-x-100"
+              data-i18n="footer_nav_projects"
+            ></a>
+            <a
+              href="index.html#gallery"
+              class="relative after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-emerald-300 after:transition-transform after:duration-200 hover:text-emerald-300 hover:after:scale-x-100 focus-visible:text-emerald-300 focus-visible:after:scale-x-100"
+              data-i18n="footer_nav_gallery"
+            ></a>
+            <a
+              href="index.html#donate"
+              class="relative after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-emerald-300 after:transition-transform after:duration-200 hover:text-emerald-300 hover:after:scale-x-100 focus-visible:text-emerald-300 focus-visible:after:scale-x-100"
+              data-i18n="footer_nav_donate"
+            ></a>
+          </nav>
+
+          <div class="flex items-center justify-center gap-3 text-white">
+            <a
+              href="https://www.facebook.com/share/1FWvvD2T1J/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              class="flex h-9 w-9 items-center justify-center rounded-full border border-white transition-all duration-200 hover:scale-105 hover:border-emerald-300 hover:bg-emerald-300 hover:text-deep"
+            >
+              <i class="ri-facebook-fill text-sm" aria-hidden="true"></i>
+            </a>
+            <a
+              href="https://www.tiktok.com/@greenluangprabang?is_from_webapp=1&sender_device=pc"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok"
+              class="flex h-9 w-9 items-center justify-center rounded-full border border-white transition-all duration-200 hover:scale-105 hover:border-emerald-300 hover:bg-emerald-300 hover:text-deep"
+            >
+              <i class="ri-tiktok-fill text-sm" aria-hidden="true"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/greenluangprabang?utm_source=ig_web_button_share_sheet&psln=ZDNlZDc0MzIxNw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              class="flex h-9 w-9 items-center justify-center rounded-full border border-white transition-all duration-200 hover:scale-105 hover:border-emerald-300 hover:bg-emerald-300 hover:text-deep"
+            >
+              <i class="ri-instagram-line text-sm" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="mt-7 flex flex-col gap-3 border-t border-white/10 pt-5 text-center text-sm text-white/70 sm:flex-row sm:items-center sm:justify-between sm:text-left"
+        >
+          <p class="inline-flex items-center gap-2">
+            <i
+              class="ri-leaf-line shrink-0 text-emerald-300"
+              aria-hidden="true"
+            ></i>
+            <span data-i18n="footer_tagline"></span>
+          </p>
+          <p
+            class="inline-flex items-center justify-center gap-2 sm:justify-start"
+          >
+            <i class="ri-copyright-line text-xs" aria-hidden="true"></i>
+            <span data-i18n="footer_copy"></span>
+          </p>
         </div>
       </div>
     </footer>
-  </body>
+  <script src="slideWaste.js"></script>
   <script src="translateWaste.js"></script>
+  </body>
 </html>

@@ -33,42 +33,7 @@
         },
       };
     </script>
-    <style>
-      #lang-switch::before {
-        position: absolute;
-        top: 0.25rem;
-        bottom: 0.25rem;
-        left: 0.25rem;
-        width: calc((100% - 0.5rem) / 2);
-        border-radius: 9999px;
-        background-color: #064e3b;
-        content: "";
-        pointer-events: none;
-        transition: transform 300ms cubic-bezier(0.2, 0.8, 0.2, 1);
-      }
-
-      #lang-switch:has([data-lang="en"].act)::before {
-        transform: translateX(100%);
-      }
-
-      #lang-switch [data-lang] {
-        position: relative;
-        z-index: 1;
-        transition: color 300ms ease;
-      }
-
-      #lang-switch [data-lang].act {
-        background-color: transparent;
-        color: #fff;
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        #lang-switch::before,
-        #lang-switch [data-lang] {
-          transition: none;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="./bottle-cap-upcycling.css" />
   </head>
   <body class="bg-paper font-sans text-deep antialiased">
     <header
@@ -564,41 +529,8 @@
       </div>
     </footer>
 
+    <script src="slideBottleCap.js"></script>
     <script>
-      const bottleCapImages = [
-        "Images_collectCaps/donate caps.jpeg",
-        "Images_collectCaps/donate caps2.jpeg",
-        "Images_collectCaps/799142879_1632444705250988_4724820050884289470_n.jpg",
-        "Images_donateTable/Donate Table 1.jpeg",
-        "Images_donateTable/Donate Table2.jpeg",
-        "Images_donateTable/Donate Table3.jpeg",
-        "Images_donateTable/Donate Table4.jpeg",
-        "Images_donateTable/Donate Table5.jpeg",
-        "Images_donateTable/WhatsApp Image 2026-10-24 at 14.22.43.jpeg",
-        "Images_donateTable/WhatsApp Image 2026-10-29 at 13.06.20.jpeg",
-      ];
-      const bottleCapImage = document.getElementById("bottle-cap-image");
-      const bottleCapImageStatus = document.getElementById(
-        "bottle-cap-image-status",
-      );
-      let bottleCapImageIndex = 0;
-
-      function showBottleCapImage(offset) {
-        bottleCapImageIndex =
-          (bottleCapImageIndex + offset + bottleCapImages.length) %
-          bottleCapImages.length;
-        bottleCapImage.src = bottleCapImages[bottleCapImageIndex];
-        bottleCapImageStatus.textContent = `${bottleCapImageIndex + 1} / ${bottleCapImages.length}`;
-      }
-
-      document
-        .getElementById("bottle-cap-image-prev")
-        .addEventListener("click", () => showBottleCapImage(-1));
-      document
-        .getElementById("bottle-cap-image-next")
-        .addEventListener("click", () => showBottleCapImage(1));
-      showBottleCapImage(0);
-
       const bottleCapCounters = document.querySelectorAll("[data-count]");
       const prefersReducedMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)",

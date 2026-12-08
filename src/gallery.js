@@ -59,7 +59,6 @@ function renderLightboxPhoto() {
   const image = document.createElement("img");
   image.alt = captionText;
   image.className = "mx-auto block rounded-xl object-contain object-center";
-  if (lightboxAspectRatio) image.style.objectFit = "contain";
   if (lightboxFrameSize) {
     image.style.width = "100%";
     image.style.height = "100%";
@@ -77,7 +76,6 @@ function renderLightboxPhoto() {
     const maxWidth = phoneLayout
       ? Math.min(window.innerWidth * 0.94, 80 * 16)
       : Math.min(
-          window.innerWidth * 0.94,
           window.innerWidth * 0.94 - 24,
           80 * 16 - 24,
         );
@@ -296,6 +294,11 @@ document.addEventListener(
 );
 
 document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && lightboxIndex >= 0) {
+    closeLightbox();
+    return;
+  }
+
   if (lightboxPhotos.length > 1 && lightboxIndex >= 0) {
     if (event.key === "ArrowRight") {
       lightboxIndex = (lightboxIndex + 1) % lightboxPhotos.length;

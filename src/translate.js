@@ -122,21 +122,21 @@ const T = {
   ],
   statusActive: ["ກຳລັງດຳເນີນການ", "in progress"],
   proj1Title: [
-    '<i class="fa-solid fa-trash mr-2 text-emerald-900" aria-hidden="true"></i><span class="/ underline"/>ກິດຈະກຳເກັບຂີ້ເຫຍື້ອໃນຊຸມຊົນ</span>',
-    '<i class="fa-solid fa-trash mr-2 text-emerald-900" aria-hidden="true"></i><span class="/ underline"/>Community Clean-Up activity</spanCommunity Clean-Up activity',
+    '<i class="fa-solid fa-trash mr-2 text-emerald-900" aria-hidden="true"></i><span class="/ underline"/>ມື້ລະຖົງ ຫຼວງພະບາງ</span>',
+    '<i class="fa-solid fa-trash mr-2 text-emerald-900" aria-hidden="true"></i><span class="/ underline"/>One Bag A Day LPB</span>',
   ],
   proj1Desc: [
-    "ຮ່ວມພະລັງຜູ້ຄົນໃນຊຸມຊົນ,ນັກຮຽນແລະອາສາສະໝັກໄວໜຸ່ມຮ່ວມກັນເກັບຂີ້ເຫຍື້ອໃນພື້ນທີ່ສາທາລະນະ,ແຄມແມ່ນ້ຳແລະຕາມເສັ້ນທາງອ້ອມຮອບໃນຕົວເມືອງເພື່ອສ້າງຈິດສຳນຶກໃນການຖິ້ມຂີ້ເຫຍື້ອທີ່ຖືກຕ້ອງ.",
-    "Uniting community members, students, and youth volunteers to collect litter in public spaces, along riverbanks, and along roads around the city to raise awareness about proper waste disposal.",
+    "ມື້ລະຖົງ ເພື່ອຄວາມສວຍງາມຂອງເມືອງມໍລະດົກໂລກຫຼວງພະບາງ",
+    "One bag a day for the beauty of the World Heritage city of Luang Prabang.",
   ],
   viewProject: ["ເບິ່ງລາຍລະອຽດໂຄງການ", "View project details"],
   proj2Title: [
-    '<i class="fa-solid fa-recycle mr-2 text-emerald-900" aria-hidden="true"></i><span class="/ underline"/>ການຣີໄຊເຄິນ ແລະ ອັບໄຊເຄິນຝາກະຕຸກນ້ຳ</span>',
-    '<i class="fa-solid fa-recycle mr-2 text-emerald-900" aria-hidden="true"></i><span class="/ underline"/>Recycling and Upcycling Plastic Bottle Caps</span>',
+    '<i class="fa-solid fa-recycle mr-2 text-emerald-900" aria-hidden="true"></i><span class="/ underline"/>Trash2Tables</span>',
+    '<i class="fa-solid fa-recycle mr-2 text-emerald-900" aria-hidden="true"></i><span class="/ underline"/>Trash2Tables</span>',
   ],
   proj2Desc: [
-    "ລວບລວມຝາກະຕຸກນ້ຳ,ຄັດແຍກປະເພດ,ແປຮູບຜ່ານຂະບວນການຣິໄຊເຄີນຮ່ວມກັບຄູ່ຮ່ວມງານເພື່ອປ່ຽນຂີ້ເຫຍື້ອໃຫ້ເປັນສິ່ງຂອງເຄື່ອງໃຊ້ສຳລັບຊຸມຊົນ.",
-    "Collecting and sorting plastic bottle caps, processing them through recycling with partners to turn waste into useful items for the community.",
+    "ປ່ຽນຝາກະຕຸກນ້ຳ ໃຫ້ກາຍເປັນໂຕະຕັ່ງ ທີ່ສາມາດບໍລິຈາກໃຫ້ກັບໂຮງຮຽນທີ່ຂາດແຄນ.",
+    "Turning plastic bottle caps into tables and chairs to donate to schools in need.",
   ],
   issues_t: ["ບັນຫາສິ່ງແວດລ້ອມ", "Environment issues"],
   issuessHeading: [

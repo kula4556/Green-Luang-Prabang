@@ -1,0 +1,81 @@
+#hd {
+  background-color: rgba(251, 250, 246, 0.9);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+#lang-switch::before {
+  position: absolute;
+  top: 0.25rem;
+  bottom: 0.25rem;
+  left: 0.25rem;
+  width: calc((100% - 0.5rem) / 2);
+  border-radius: 9999px;
+  background-color: #064e3b;
+  content: "";
+  pointer-events: none;
+  transition: transform 300ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+#lang-switch:has([data-lang="en"].act)::before {
+  transform: translateX(100%);
+}
+
+#lang-switch [data-lang] {
+  position: relative;
+  z-index: 1;
+  transition: color 300ms ease;
+}
+
+#lang-switch [data-lang].act {
+  background-color: transparent;
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #lang-switch::before,
+  #lang-switch [data-lang] {
+    transition: none;
+  }
+}
+
+.waste-guide-card {
+  --bin-accent: #2563eb;
+  --bin-tint: #eff6ff;
+  border-color: color-mix(in srgb, var(--bin-accent) 18%, white);
+}
+
+.waste-guide-art {
+  background:
+    radial-gradient(
+      circle at 50% 42%,
+      color-mix(in srgb, var(--bin-accent) 18%, white),
+      transparent 68%
+    ),
+    linear-gradient(145deg, var(--bin-tint), #fff 78%);
+}
+
+.waste-guide-bin {
+  filter: drop-shadow(0 22px 18px rgb(10 59 42 / 16%));
+}
+
+.waste-guide-content.is-changing {
+  animation: waste-guide-enter 360ms ease both;
+}
+
+@keyframes waste-guide-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .waste-guide-content.is-changing {
+    animation: none;
+  }
+}

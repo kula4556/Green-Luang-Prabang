@@ -9,7 +9,8 @@ let solutionIndex = 0;
         const content = document.getElementById("solution-content");
         const ecoIllustration =
           slide.image === "Images/Stop Burning Waste_ Choose Composting.png" ||
-          slide.image === "Images/Eco-Friendly Transportation Showcase.png";
+          slide.image === "Images/Eco-Friendly Transportation Showcase.png" ||
+          slide.image === "Images/Hands Nurturing a Global Garden.png";
         const illustrationImage = solutionIndex === 0 || ecoIllustration;
 
         imageFrame.classList.toggle(

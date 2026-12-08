@@ -1,7 +1,7 @@
 // Bilingual Translation Dictionary for Air Page
       const T = {
-        back_projects: ["ກັບສູ່ໂຄງການ", "Back to projects"],
-        badge_air: ["ຄຸນນະພາບອາກາດ · ຫຼວງພະບາງ", "Air Quality · Luang Prabang"],
+        back_issues: ["ກັບໄປຫາບັນຫາ", "Back to issues"],
+        air_eyebrow: ["<i class='fa-solid fa-wind'></i>ອາກາດທີ່ເຮົາຫາຍໃຈ ຄືຊີວິດທີ່ເຮົາດຳລົງຢູ່.", "The air we breathe is the life we live."],
         hero_title: [
           "ມົນລະພິດທາງອາກາດໃນຕົວເມືອງຫຼວງພະບາງ.",
           "Air Pollution in Luang Prabang.",
@@ -86,14 +86,14 @@
           "PM2.5 from air pollution can enter the lungs and bloodstream directly, causing eye irritation, and sore throat. It is especially dangerous for children and the elderly.",
         ],
 
-        sol_eyebrow: ["ການຮ່ວມມືແກ້ໄຂບັນຫາອາກາດ", "Air Quality Collaboration"],
+        sol_eyebrow: ["ແນວທາງແກ້ໄຂ", "Solutions"],
         sol_title: [
-          "ແນວທາງການຮັບມື ແລະ ສ້າງອາກາດສະອາດໃນຫຼວງພະບາງ",
-          "Approaches for Clean Air in Luang Prabang",
+          "ແນວທາງການຮັບມືມົນລະພິດທາງອາກາດໃນຫຼວງພະບາງ",
+          "Approaches to air pollution in Luang Prabang",
         ],
         sol_sub: [
-          "Green Luang Prabang ເຊື່ອວ່າການຫຼຸດມົນລະພິດທາງອາກາດຕ້ອງອາໄສຄວາມຮ່ວມມືຈາກທຸກພາກສ່ວນ ທັງຊາວນາ ຊຸມຊົນ ແລະ ພາກສ່ວນທ້ອງຖິ່ນ",
-          "Green Luang Prabang believes reducing air pollution requires cooperation from all sectors: farmers, communities, and local authorities.",
+          "Green Luang Prabang ເຊື່ອວ່າການຫຼຸດຜ່ອນມົນລະພິດທາງອາກາດຕ້ອງອາໄສຄວາມຮ່ວມມືຈາກທຸກໆພາກສ່ວນໃນຊຸມຊົນ ແລະ ທ້ອງຖິ່ນອື້ນໆ.",
+          "Green Luang Prabang believes that reducing air pollution requires cooperation from all sectors within the community and neighboring regions.",
         ],
         sol_card_label: ["ວິທີປະຕິບັດ", "ACTION STEP"],
         solution_examples: ["ຕົວຢ່າງ", "EXAMPLES"],
@@ -131,21 +131,34 @@
         ],
 
         s4_title: [
-          "ປູກຕົ້ນໄມ້ ແລະ ຮັກສາພື້ນທີ່ສີຂຽວ",
-          "Plant Trees and Protect Green Spaces",
+          "ຮັກສາພື້ນທີ່ສີຂຽວ",
+          "Protect Green Spaces",
         ],
         s4_desc: [
           "ນັກຮຽນສາມາດຮ່ວມກັນປູກຕົ້ນໄມ້ໃນໂຮງຮຽນ, ບ້ານ ແລະ ພື້ນທີ່ສາທາລະນະ ພ້ອມທັງດູແລຮັກສາປ່າໄມ້. ຕົ້ນໄມ້ຊ່ວຍດູດຊັບຄາບອນໄດອອກໄຊ, ດັກຈັບຝຸ່ນບາງສ່ວນ ແລະ ສ້າງສິ່ງແວດລ້ອມທີ່ຮົ່ມເຢັນ.",
-          "Students can work together to plant trees in schools, communities, and public areas while helping protect forests. Trees absorb carbon dioxide, capture some airborne particles, and create cooler, greener environments.Walk or cycle for short trips around town. For longer journeys, carpool with classmates or share tuk-tuks. Keep motorbikes tuned and tires properly inflated to reduce exhaust emissions.",
+          "Students can work together to plant trees at schools, in communities, and in public spaces while helping care for forests. Trees absorb carbon dioxide, capture some airborne particles, and create cooler, shadier environments.",
         ],
 
         footer_desc: [
-          "ຫຼວງພະບາງທີ່ສະອາດ ຂຽວ ແລະ ຍືນຍົງກວ່າ ບ່ອນທີ່ຊຸມຊົນຮ່ວມກັນປົກປ້ອງທຳມະຊາດ ແລະ ສ້າງໂອກາດໃຫ້ຄົນລຸ້ນຕໍ່ໄປ.",
-          "A cleaner, greener, and more sustainable Luang Prabang where communities work together to protect nature.",
+          "Green Luang Prabang ສ້າງແຮງບັນດານໃຈໃນການຮັບຜິດຊອບຕໍ່ສິ່ງແວດລ້ອມ ໂດຍເຊື່ອມໂຍງຊຸມຊົນເຂົ້າກັນ ເພື່ອຫຼຸດຜ່ອນຂີ້ເຫຍື້ອ ນຳວັດສະດຸເຫຼືອໃຊ້ກັບມາໃຊ້ໃໝ່ ແລະ ສ້າງການປ່ຽນແປງທີ່ດີໃຫ້ຫຼວງພະບາງ.",
+          "Green Luang Prabang inspires environmental responsibility by bringing communities together to reduce waste, reuse materials, and create positive change in Luang Prabang.",
+        ],
+        footer_location: ["ຫຼວງພະບາງ, ລາວ", "Luang Prabang, Laos"],
+        footer_contact: ["ຕິດຕໍ່", "Contact"],
+        footer_phone: ["ໂທ:", "Phone:"],
+        footer_email: ["ອີເມວ:", "Email:"],
+        footer_nav_home: ["ໜ້າຫຼັກ", "Home"],
+        footer_nav_about: ["ກ່ຽວກັບພວກເຮົາ", "About us"],
+        footer_nav_projects: ["ໂຄງການ", "Projects"],
+        footer_nav_gallery: ["ຄັງຮູບ", "Gallery"],
+        footer_nav_donate: ["ບໍລິຈາກຝາກະຕຸກນ້ຳ", "Donate bottle caps"],
+        footer_tagline: [
+          "ການປົກປ້ອງທຳມະຊາດເລີ່ມຈາກທາງເລືອກຂອງພວກເຮົາໃນມື້ນີ້.",
+          "Protecting nature starts with the choices we make today.",
         ],
         footer_copy: [
-          "© 2026 Green Luang Prabang. ໂຄງການສິ່ງແວດລ້ອມຊຸມຊົນ.",
-          "© 2026 Green Luang Prabang. Community Environmental Initiative.",
+          "2026 Kula. ສະຫງວນສິດທັງໝົດ.",
+          "2026 Kula. All rights reserved.",
         ],
         back_main_site: ["ກັບສູ່ເວັບໄຊຫຼັກ ↗", "Back to Main Site ↗"],
       };
@@ -157,9 +170,9 @@
           image: "Images/Clean Air Earth_ A Pollution-Free Future.png",
           alt: ["ຊາວໜຸ່ມຮ່ວມມືກັນໃນກິດຈະກຳຊຸມຊົນ", "Young people collaborating on a community initiative"],
           examples: [
-            ["ນັກຮຽນຈັດກິດຈະກຳສ້າງຄວາມຮັບຮູ້ກ່ຽວກັບມົນລະພິດທາງອາກາດ.", "Students organize air pollution awareness campaigns."],
+            ["ຈັດກິດຈະກຳສ້າງຄວາມຮັບຮູ້ກ່ຽວກັບມົນລະພິດທາງອາກາດ.", "Organize air pollution awareness campaigns."],
             ["ສ້າງວິດີໂອ ແລະ ໂປສເຕີເພື່ອໃຫ້ຄວາມຮູ້.", "Create educational videos and posters."],
-            ["ຈັດກິດຈະກຳເຜີຍແຜ່ຂໍ້ມູນແລະວິທີແກ້ກ່ຽວກັບບັນຫາມົນລະພິດໃຫ້ແກ່ຊຸມຊົນຢ່າງທົ່ວເຖິງ", "Organize community-wide activities to share information and solutions about pollution."],
+            ["ເຄືອຂ່າຍຊາວໜຸ່ມເພື່ອການຮັບມືກັບການປ່ຽນແປງດິນຟ້າອາກາດ", "Youth Climate Action Network"],
           ],
           resourceLink: {
             href: "https://gggi.org/dont-wait-for-the-smoke-to-clear-invest-in-clean-air-youth-and-innovative-adaptation/",
@@ -172,31 +185,31 @@
           image: "Images/Stop Burning Waste_ Choose Composting.png",
           alt: ["ຖັງຄັດແຍກຂີ້ເຫຍື້ອສຳລັບຈັດການຂີ້ເຫຍື້ອໃນຄົວເຮືອນ", "Waste-sorting bins for responsible household waste habits"],
           examples: [
-            ["ແຍກພາດສະຕິກ, ເຈ້ຍ ແລະ ຂີ້ເຫຍື້ອອິນຊີແທນການຈູດໃບໄມ້", "Separate plastic, paper, and organic waste instead of burning leaves"],
-            ["ເຮັດຝຸ່ນບົ່ມຈາກເສດອາຫານ ແລະ ໃບໄມ້", "Compost food scraps and fallen leaves"],
-            ["ໃຊ້ເຕົາໄຟຟ້າ ຫຼື ແກັສ LPG ແທນຖ່ານ ຫຼື ຟືນເມື່ອເປັນໄປໄດ້", "Choose electric or LPG cooking instead of charcoal or firewood when possible"],
+            ["ແຍກພາດສະຕິກ, ເຈ້ຍ ແລະ ຂີ້ເຫຍື້ອອິນຊີແທນການຈູດໃບໄມ້.", "Separate plastic, paper, and organic waste instead of burning leaves."],
+            ["ເຮັດຝຸ່ນບົ່ມຈາກເສດອາຫານ ແລະ ໃບໄມ້.", "Compost food scraps and fallen leaves."],
+            ["ໃຊ້ເຕົາໄຟຟ້າ ຫຼື ແກັສ LPG ແທນຖ່ານ ຫຼື ຟືນເມື່ອເປັນໄປໄດ້.", "Choose electric or LPG cooking instead of charcoal or firewood when possible."],
           ],
         },
         {
           title: "s3_title",
           description: "s3_desc",
           image: "Images/Eco-Friendly Transportation Showcase.png",
-          alt: ["ທິວທັດເມືອງຫຼວງພະບາງສຳລັບການເດີນທາງໃກ້ໆ", "Luang Prabang town, where walking and cycling are convenient"],
+          alt: ["ທິວທັດເມືອງຫຼວງພະບາງສຳລັບການເດີນທາງໃກ້ໆ", "Luang Prabang town, where walking and cycling are convenient."],
           examples: [
-            ["ຍ່າງ ຫຼື ຂີ່ລົດຖີບສຳລັບການເດີນທາງໃກ້ໆ", "Walk or cycle for short trips"],
-            ["ແບ່ງປັນລົດກັບໝູ່ ຫຼື ໃຊ້ລົດຕຸກໆຮ່ວມກັນ", "Carpool with classmates or share tuk-tuks"],
-            ["ບຳລຸງຮັກສາລົດຈັກ ແລະ ກວດເຊັກລົມຢາງໃຫ້ເໝາະສົມ", "Maintain motorbikes and keep tires properly inflated"],
+            ["ຍ່າງ ຫຼື ຂີ່ລົດຖີບສຳລັບການເດີນທາງໃກ້ໆ.", "Walk or cycle for short trips."],
+            ["ແບ່ງປັນລົດກັບໝູ່ ຫຼື ໃຊ້ລົດຕຸກໆຮ່ວມກັນ.", "Carpool with classmates or share tuk-tuks."],
+            ["ນຳໃຊ້ລົດຖີບ ຫຼື ລົດຈັກໄຟຟ້າ.", "Use bicycles or electric motorbikes."],
           ],
         },
         {
           title: "s4_title",
           description: "s4_desc",
-          image: "Images/pexels-cdc-library-3993211.jpg",
-          alt: ["ການປົກປ້ອງສຸຂະພາບຈາກມົນລະພິດທາງອາກາດ", "Protecting health from air pollution"],
+          image: "Images/Hands Nurturing a Global Garden.png",
+          alt: ["ປ່າໄມ້ປົກຄຸມພູເຂົາຮອບເມືອງຫຼວງພະບາງ", "Forested hills surrounding Luang Prabang"],
           examples: [
-            ["ເກັບໜ້າກາກ N95 ຫຼື KN95 ທີ່ໃສ່ກະຊັບໄວ້ໃນກະເປົານັກຮຽນຊ່ວງເດືອນກຸມພາ-ເມສາ", "Keep a well-fitting N95 or KN95 mask in your school bag from February to April"],
-            ["ປິດປ່ອງຢ້ຽມຫ້ອງຮຽນ ແລະ ຫ້ອງນອນເມື່ອຄວັນຫຼາຍ", "Keep classroom and bedroom windows closed when smoke is heavy"],
-            ["ໃຊ້ເຄື່ອງຟອກອາກາດ ຫຼື ຜ້າປຽກຊ່ວຍກັ້ນຝຸ່ນພາຍໃນອາຄານ", "Use an air purifier or damp-cloth barriers to help keep indoor air breathable"],
+            ["ຮ່ວມກັນປູກຕົ້ນໄມ້ໃນໂຮງຮຽນ, ບ້ານ ແລະ ພື້ນທີ່ສາທາລະນະ.", "Plant trees together at schools, in communities, and in public spaces."],
+            ["ຫົດນ້ຳ ແລະ ດູແລຕົ້ນໄມ້ທີ່ປູກໃໝ່ຢ່າງສະໝ່ຳສະເໝີ.", "Water and regularly care for newly planted trees."],
+            ["ຮ່ວມກັນດູແລຮັກສາປ່າໄມ້ ແລະ ພື້ນທີ່ສີຂຽວ.", "Help protect forests and green spaces."],
           ],
         },
       ];

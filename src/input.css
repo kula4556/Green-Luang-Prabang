@@ -130,3 +130,80 @@ html {
           transform: none;
         }
       }
+      @media (max-width: 640px) {
+        body {
+          overflow-x: clip;
+        }
+
+        body > header.fixed {
+          padding-top: env(safe-area-inset-top, 0px);
+        }
+
+        body > header.fixed > div:first-child {
+          min-height: 4.5rem;
+          gap: 0.5rem;
+          padding-inline: 0.75rem;
+        }
+
+        body > header.fixed > div:first-child > a[aria-label] {
+          flex: 1 1 auto;
+          min-width: 0;
+          gap: 0.5rem;
+        }
+
+        body > header.fixed > div:first-child > a[aria-label] > span:first-child {
+          width: 2.5rem;
+          height: 2.5rem;
+        }
+
+        body > header.fixed > div:first-child > a[aria-label] > span:nth-child(2) {
+          min-width: 0;
+        }
+
+        body > header.fixed > div:first-child > a[aria-label] b {
+          font-size: clamp(0.7rem, 3.2vw, 0.875rem);
+          line-height: 1.15;
+          letter-spacing: -0.025em;
+        }
+
+        body > header.fixed > div:first-child > a[aria-label] small {
+          display: none;
+        }
+
+        body > header.fixed > div:first-child > div:last-child {
+          flex: 0 0 auto;
+          gap: 0.35rem;
+        }
+
+        #lang-switch {
+          flex: 0 0 auto;
+          padding: 0.1rem;
+        }
+
+        #lang-switch [data-lang] {
+          min-height: 1.75rem;
+          padding: 0.25rem 0.4rem;
+          font-size: 0.75rem;
+          line-height: 1;
+        }
+
+        body > header.fixed > div:first-child > div:last-child > a:not([aria-label]) {
+          padding: 0.45rem 0.55rem;
+          font-size: 0.7rem;
+          line-height: 1.15;
+          white-space: nowrap;
+        }
+
+        nav[aria-label="Footer navigation"] a {
+          min-height: 2.75rem;
+          padding-block: 0.45rem;
+          font-size: 0.875rem;
+          line-height: 1.35;
+        }
+      }
+
+      @media (max-width: 360px) {
+        body > header.fixed > div:first-child > a[aria-label] > span:nth-child(2) {
+          display: none;
+        }
+      }
