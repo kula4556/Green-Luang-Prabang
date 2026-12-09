@@ -39,8 +39,9 @@ const T = {
   donate_shipping_phone_label: ["ໂທ: ", "Phone: "],
   nav_home: ["ໜ້າຫຼັກ", "Home"],
   nav_about: ["ກ່ຽວກັບພວກເຮົາ", "About Us"],
-  nav_projects: ["ໂຄງການ", "Our Projects"],
-  nav_impact: ["ຜົນກະທົບ", "Our Impact"],
+  nav_projects: ["ຄຸນຄ່າ", "Values"],
+  nav_impact: ["ໂຄງການ", "Projects"],
+  nav_issues: ["ບັນຫາ", "Issues"],
   nav_gallery: ["ຄັງຮູບ", "Gallery"],
   eyebrow: [
     "ປ່ຽນຂີ້ເຫຍື້ອໃຫ້ເປັນໂອກາດ, ປ່ຽນທຳມະຊາດໃຫ້ຍືນຍົງ.",
@@ -207,12 +208,13 @@ const T = {
   footer_copyright: ["2026 Kula. ສະຫງວນສິດທັງໝົດ.", "2026 Kula. All rights reserved."],
 };
 const NAV = [
-  "home",
-  "about",
-  "projects",
-  "impact",
-  "gallery",
-  "donate",
+  ["home", "nav_home"],
+  ["about", "nav_about"],
+  ["value", "nav_projects"],
+  ["projects", "nav_impact"],
+  ["issues", "nav_issues"],
+  ["gallery", "nav_gallery"],
+  ["donate", "nav_donate"],
 ];
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
@@ -230,8 +232,8 @@ function render() {
     b.setAttribute("aria-pressed", b.dataset.lang === L);
   });
   $("#mp").innerHTML = NAV.map(
-    (k) =>
-      `<a href="#${k}" class="group flex items-center justify-between rounded-2xl px-5 py-3 font-medium hover:bg-white/10"><span class="relative after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-75 after:bg-white after:transition-transform after:duration-300 group-hover:after:scale-x-100 group-focus-visible:after:scale-x-100">${t("nav_" + k)}</span><i class="ri-arrow-right-line transition-transform duration-300 group-hover:translate-x-1 group-focus-visible:translate-x-1" aria-hidden="true"></i></a>`,
+    ([id, label]) =>
+      `<a href="#${id}" class="group flex items-center justify-between rounded-2xl px-5 py-3 font-medium hover:bg-white/10"><span class="relative after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-75 after:bg-white after:transition-transform after:duration-300 group-hover:after:scale-x-100 group-focus-visible:after:scale-x-100">${t(label)}</span><i class="ri-arrow-right-line transition-transform duration-300 group-hover:translate-x-1 group-focus-visible:translate-x-1" aria-hidden="true"></i></a>`,
   ).join("");
 }
 /* dialog */
