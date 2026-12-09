@@ -6,8 +6,8 @@ const T = {
     "A clean and beautiful Luang Prabang starts with us.",
   ],
   i_btn: ["ສຳຫຼວດພາລະກິດຂອງພວກເຮົາ", "Explore Our Mission"],
-  donate: ["ບໍລິຈາກຝາກະຕຸກນ້ຳ", "Donate Bottle Caps"],
-  nav_donate: ["ບໍລິຈາກຝາກະຕຸກນ້ຳ", "Donate Bottle Caps"],
+  donate: ["ບໍລິຈາກຝາກະຕຸກ", "Donate Bottle Caps"],
+  nav_donate: ["ບໍລິຈາກຝາກະຕຸກ", "Donate Bottle Caps"],
   donate_eyebrow: ["ຮ່ວມມືກັນເພື່ອສິ່ງແວດລ້ອມ", "COMMUNITY-POWERED RECYCLING"],
   donate_heading: ["ບໍລິຈາກ", "Donate "],
   donate_description: [
@@ -190,7 +190,7 @@ const T = {
   filterEdu: ["ບໍລິຈາກໂຕະ-ຕັ້ງ", "Donating tables and chairs"],
   Cleanup_T: ["ຮູບພາບກິດຈະກຳເກັບຂີ້ເຫຍື້ອ.", "Waste Cleanup photos."],
   Booth_T: ["ຮູບພາບກິດຈະກຳຕັ້ງບູດ.", "Booth Activity photos."],
-  Caps_T: ["ຮູບພາບລວບລວມຝາຂວດນ້ຳ.", "Collected caps photos."],
+  Caps_T: ["ຮູບພາບລວບລວມຝາກະຕຸກ.", "Bottle cap collection photos"],
   TableDonate_T: ["ຮູບພາບກິດຈະກຳບໍລິຈາກໂຕະ.", "Table donation activity photos"],
   foot: [
     "ການປົກປ້ອງສິ່ງແວດລ້ອມເລີ່ມຈາກພວກເຮົາໃນມື້ນີ້.",

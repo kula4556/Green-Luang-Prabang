@@ -264,6 +264,22 @@ addHiddenGalleryPhotos("caps", "Images_collectCaps", [
   "799142879_1632444705250988_4724820050884289470_n.jpg",
   "donate caps.jpeg",
   "donate caps2.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.42.03.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.42.42.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.42.54.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.43.06.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.43.32.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.43.59.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.44.17.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.44.33.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.44.54.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.45.23.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.45.35.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.45.53.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.46.38.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.46.59.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.47.18.jpeg",
+  "WhatsApp Image 2026-12-08 at 12.47.59.jpeg",
 ]);
 
 addHiddenGalleryPhotos("education", "Images_donateTable", [
@@ -273,6 +289,7 @@ addHiddenGalleryPhotos("education", "Images_donateTable", [
   "Donate Table4.jpeg",
   "Donate Table5.jpeg",
   "WhatsApp Image 2026-10-24 at 14.22.43.jpeg",
+  ""
 ]);
 
 document.querySelectorAll(".gallery-item").forEach((item) => {
