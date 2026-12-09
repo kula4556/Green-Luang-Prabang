@@ -8,7 +8,7 @@ const T = {
   i_btn: ["ສຳຫຼວດພາລະກິດຂອງພວກເຮົາ", "Explore Our Mission"],
   donate: ["ບໍລິຈາກຝາກະຕຸກ", "Donate Bottle Caps"],
   nav_donate: ["ບໍລິຈາກຝາກະຕຸກ", "Donate Bottle Caps"],
-  donate_eyebrow: ["ຮ່ວມມືກັນເພື່ອສິ່ງແວດລ້ອມ", "COMMUNITY-POWERED RECYCLING"],
+  donate_eyebrow: ["ຮ່ວມມືກັນເພື່ອສິ່ງແວດລ້ອມ", "Together for the Environment"],
   donate_heading: ["ບໍລິຈາກ", "Donate "],
   donate_description: [
     "ຝາກະຕຸກນ້ຳທີ່ທ່ານມອບໃຫ້ຈະຖືກລວບລວມແລະນຳໄປຣີໄຊເຄິນເປັນໂຕະຕັ່ງເພື່ອສົ່ງມອບໃຫ້ກັບໂຮງຮຽນທີ່ຂາດແຄນຕໍ່ໄປ.",
