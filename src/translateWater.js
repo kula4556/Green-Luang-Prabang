@@ -61,8 +61,8 @@ const T = {
   solution_previous: ["ກ່ອນໜ້າ", "Previous"],
   solution_next: ["ຕໍ່ໄປ", "Next"],
   solution_image_note: [
-    "ຮູບປະກອບສ້າງດ້ວຍ AI; ຮູບພາບເປັນຕົວຢ່າງ ແລະ ອາດຕ້າງປັບໃຫ້ເໝາະສົມກັບການປະຕິບັດທ້ອງຖິ່ນ.",
-    "AI-generated illustration · Images are examples and may need adapting to local activities."
+    "ຮູບພາບເຫຼົ່ານີ້ແມ່ນສ້າງມາຈາກ ChatGPT.",
+    "These images were created using ChatGPT."
   ],
   s1_title: ["ການຈັດຕັ້ງກິດຈະກຳທຳຄວາມສະອາດ", "Community Cleanups"],
   s1_desc: [

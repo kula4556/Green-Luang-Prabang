@@ -100,8 +100,8 @@
         solution_previous: ["ກ່ອນໜ້າ", "Previous"],
         solution_next: ["ຕໍ່ໄປ", "Next"],
         solution_image_note: [
-          "ຮູບປະກອບສ້າງດ້ວຍ AI · ປະເພດຂີ້ເຫຍື້ອໃນຮູບເປັນຕົວຢ່າງ; ກະລຸນາປະຕິບັດຕາມຄຳແນະນຳການຄັດແຍກໃນທ້ອງຖິ່ນ.",
-          "AI-generated illustration · Waste types shown in the image are examples; please follow local sorting guidance.",
+          "ຮູບພາບເຫຼົ່ານີ້ແມ່ນສ້າງມາຈາກ ChatGPT.",
+          "These images were created using ChatGPT.",
         ],
         s1_title: [
           "ການສ້າງຄວາມຮັບຮູ້ມົນລະພິດທາງອາກາດ",

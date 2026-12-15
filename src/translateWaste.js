@@ -14,7 +14,7 @@ const T = {
      "Luang Prabang generates approximately <strong>70 to 100 tons of waste per day</strong>. With rapid urbanization and tourism growth, waste management has become one of the most urgent sustainability goals requiring immediate action.",
   ],
   btn_explore: ["ເບິ່ງຜົນກະທົບ", "View Impact"],
-  btn_solutions: ["ຄູ່ມືຄັດແຍກຂີ້ເຫຍື້ອ", "Waste Sorting Guide"],
+  btn_solutions: ["ແນວທາງແກ້ໄຂ", "Keys Solutions"],
   img_caption: [
     "ຂີ້ເຫຍື້ອທີ່ບໍ່ໄດ້ຄັດແຍກສົ່ງຜົນກະທົບຕໍ່ສິ່ງແວດລ້ອມ ແລະ ລະບົບນິເວດແມ່ນ້ຳ.",
     "Unsorted waste impacts the environment and river ecosystems.",
@@ -55,8 +55,8 @@ const T = {
     "Green Luang Prabang proposes the following solutions for waste management:",
   ],
   guide_image_note: [
-    "ຕົວຢ່າງຂີ້ເຫຍື້ອໃນຮູບເປັນພຽງຄຳແນະນຳ; ສີຖັງແລະກົດການຄັດແຍກອາດແຕກຕ່າງກັນ ກະລຸນາປະຕິບັດຕາມຄຳແນະນຳໃນທ້ອງຖິ່ນ.",
-    "Examples are for guidance. Bin colors and sorting rules can vary; follow local collection instructions.",
+    "ຮູບພາບຖັງຂີ້ເຫຍື້ອເຫຼົ່ານີ້ແມ່ນສ້າງມາຈາກ ChatGPT.",
+    "These images of trash cans were created using ChatGPT.",
   ],
   guide_examples: ["ຕົວຢ່າງຂີ້ເຫຍື້ອ", "EXAMPLES"],
   guide_previous: ["ກ່ອນໜ້າ", "Previous"],

@@ -220,25 +220,12 @@
           class="absolute right-[8%] top-24 z-4 hidden h-34 w-34 rounded-full border border-deep/20 lg:block"
           aria-hidden="true"
         ></div>
-        <svg
-          class="fl absolute right-[18%] top-[30%] z-4 hidden h-10 w-20 text-leaf/70 md:block"
-          aria-hidden="true"
-          viewBox="0 0 64 40"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2.5"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path d="M56 5C35 5 16 9 9 23c-4 9 2 15 11 13C35 33 49 20 56 5Z" />
-          <path d="M9 35c11-10 22-19 41-28" />
-        </svg>
         <div class="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-12">
           <p
             class="flex items-center gap-4 text-sm font-bold tracking-wider text-deep/75"
           >
             <span
-              class="inline-flex items-center gap-2 rounded-full border border-solid border-deep/20 bg-white/10 px-4 py-1 shadow-[inset_0_0_8px_rgba(0,0,0,0.15)]"
+              class="inline-flex items-center gap-2 border-b bg-white/20 px-4 py-1"
               ><i
                 class="fa-solid fa-tree text-emerald-700 text-xl"
                 aria-hidden="true"
@@ -257,7 +244,7 @@
           <div class="w-fit flex flex-wrap gap-3 mt-4">
             <a
               href="#projects"
-              class="inline-flex items-center gap-2 rounded-full bg-forest px-5 py-3 text-sm font-semibold text-white shadow-[inset_0_0_15px_white] transition duration-300 hover:bg-leaf sm:px-8 sm:py-4 sm:text-base"
+              class="inline-flex items-center gap-2 rounded-full bg-forest px-5 py-3 text-sm font-semibold text-white shadow-[inset_0_3px_15px_white] transition duration-300 hover:bg-leaf sm:px-8 sm:py-4 sm:text-base"
             >
               <span data-i18n="explore"></span>
               <i
@@ -640,9 +627,9 @@
               data-i18n="issuessHeading"
             ></h2>
           </div>
-          <div class="lg:flex justify-between md:grid gap-8">
+          <div class="flex flex-col gap-8 lg:flex-row lg:items-start lg:justify-between">
             <div
-              class="grid max-w-full h-fit md:grid-cols-2 lg:grid-cols-3 gap-3"
+              class="order-2 grid h-fit w-full grid-cols-1 gap-3 md:grid-cols-3 lg:order-1 lg:min-w-0 lg:flex-1"
             >
               <!-- Project 1: Community Clean-Up -->
               <div
@@ -774,7 +761,9 @@
                 </div>
               </div>
             </div>
-            <div class="max-w-72 space-y-3 text-slate-600">
+            <div
+              class="order-1 w-full space-y-3 text-left text-slate-600 md:max-w-none lg:order-2 lg:max-w-72 lg:shrink-0"
+            >
               <h3
                 class="text-2xl font-bold text-brand-800 text-emerald-950"
                 data-i18n="issues_Infor_T"
@@ -1055,7 +1044,7 @@
 
                 <div class="pt-4">
                   <div
-                    class="inline-flex items-center gap-3 rounded-full bg-mist/50 px-6 py-3 text-lg font-bold text-forest sm:text-xl"
+                    class="inline-flex items-center gap-3 rounded-full border-t px-6 py-3 text-lg font-bold text-forest sm:text-xl"
                   >
                     <i
                       class="fa-solid fa-seedling text-forest"
@@ -1072,7 +1061,7 @@
                 >
                   <div class="mb-6 flex items-start gap-3">
                     <div
-                      class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-mist/50 text-2xl text-forest"
+                      class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl border text-2xl text-forest"
                     >
                       <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
                     </div>
@@ -1110,7 +1099,7 @@
                       ></p>
                     </div>
                     <div
-                      class="flex items-start gap-3 rounded-2xl border border-deep/10 bg-paper p-4"
+                      class="flex items-start gap-3 rounded-2xl border border-deep/10 p-4"
                     >
                       <span
                         class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-mist/50 font-extrabold text-forest"
